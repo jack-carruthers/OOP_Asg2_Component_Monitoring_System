@@ -14,7 +14,7 @@ A console application that can monitor aircraft components and report its status
 
 ## Requirements 
 
-C++17 complier (I used g++ from MinGW-w64/WinLibs).
+C++17 complier (I used g++).
 
 ## Run the prebuilt programs (Windows)
 Open a terminal in the project folder and run:
@@ -24,8 +24,8 @@ Open a terminal in the project folder and run:
 ./bin/run_tests.exe
 ```
 
-`acms.exe` is the application. `run_tests.exe` runs the automated tests and ends with
-a line such as `Passed 78 of 78`. These programs only run on Windows. On other systems, build from source below.
+acms.exe is the application. run_tests.exe runs the automated tests and ends with
+a line such as Passed 78 of 78. These programs only run on Windows. On other systems, build from source below.
 
 
 ## Build and run application 
